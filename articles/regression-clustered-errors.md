@@ -176,4 +176,11 @@ x を固定した本当の標準偏差：1つ目の世界 0.355、1,000個の平
 
 ---
 
+**【追記】ケーススタディ用の人工データセットと解説書を公開しました**
+本シリーズで扱った「回帰分析の前提の崩れと判断への影響」を1つの実務ケース（店舗×週のWeb広告予算配分）で体験できる人工データセットを、解説書PDF・Python再現コード付きで公開しました。解説書を開く前に自分の配分案を提出し、裏側のモデルとのずれを確認できるフォームも用意しています。
+
+[https://www.interestat.jp/datasets/ad-budget-v1?utm_campaign=reg_dataset_v1&utm_source=zenn&utm_medium=shelf&utm_content=reg_series_footer](https://www.interestat.jp/datasets/ad-budget-v1?utm_campaign=reg_dataset_v1&utm_source=zenn&utm_medium=shelf&utm_content=reg_series_footer)
+
+---
+
 図とコードは筆者が設計し、生成と文章の整理にAIの支援を受けています。
