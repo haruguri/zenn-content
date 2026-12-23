@@ -3,7 +3,7 @@ title: "店舗×週データでWeb広告の追加予算を配分する（1）EDA
 emoji: "📊"
 type: "tech"
 topics: ["Python", "データ分析", "回帰分析", "統計学", "因果推論"]
-published: false
+published: true
 ---
 
 実務のマーケティング分析でよくある「来期の追加予算をどの店舗にいくら配るか」という意思決定を題材に、先日公開した人工データセット（`ad-budget-v1`）をPythonで実際に分析していく連載です。
