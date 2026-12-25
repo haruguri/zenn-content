@@ -3,7 +3,7 @@ title: "店舗×週データでWeb広告の追加予算を配分する（2）ラ
 emoji: "🌲"
 type: "tech"
 topics: ["Python", "機械学習", "データ分析", "統計学", "因果推論"]
-published: false
+published: true
 ---
 
 ドラッグストアチェーンの来期Web広告予算（週あたり最大300万円の追加枠）をどの店舗にいくら配るか、という意思決定ケース（`ad-budget-v1`）をPythonで分析する連載の第2回です。
